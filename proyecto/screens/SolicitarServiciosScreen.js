@@ -13,7 +13,6 @@ import AppHeader from '../components/AppHeader';
 import SearchBar from '../components/SearchBar';
 import Tarjetas from '../components/Tarjetas';
 import CustomButton from '../components/CustomButton';
-import UserBottomTabBar from '../components/UserBottomTabBar';
 
 export default function SolicitarServiciosScreen() {
   const [modalVisible, setModalVisible] = useState(false);
@@ -170,8 +169,6 @@ export default function SolicitarServiciosScreen() {
           </View>
         </View>
       </Modal>
-
-      <UserBottomTabBar activeTab="Inicio" />
     </SafeAreaView>
   );
 }

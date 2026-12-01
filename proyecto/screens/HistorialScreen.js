@@ -10,7 +10,6 @@ import {
 } from 'react-native';
 import AppHeader from '../components/AppHeader';
 import Tarjetas from '../components/Tarjetas';
-import UserBottomTabBar from '../components/UserBottomTabBar';
 
 export default function HistorialScreen() {
   const pestanas = [
@@ -109,9 +108,6 @@ export default function HistorialScreen() {
           </Tarjetas>
         ))}
       </ScrollView>
-
-      {/* Barra de Navegación Inferior */}
-      <UserBottomTabBar activeTab="Inicio" />
     </SafeAreaView>
   );
 }

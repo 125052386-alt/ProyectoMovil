@@ -13,7 +13,7 @@ import {
 } from 'react-native';
 import AppHeader from '../components/AppHeader';
 import Tarjetas from '../components/Tarjetas';
-import UserBottomTabBar from '../components/UserBottomTabBar';
+import CustomButton from '../components/CustomButton';
 
 export default function MisServiciosScreen() {
   const [modalVisible, setModalVisible] = useState(false);
@@ -93,7 +93,21 @@ export default function MisServiciosScreen() {
                   trackColor={{ false: '#CBD5E1', true: '#0FAD76' }}
                   thumbColor="#FFFFFF"
                   style={styles.interruptor}
+                  
                 />
+
+                <View style={styles.filaAcciones}>
+                  <CustomButton
+                    title="Ver"
+                    variant="action-view"
+                    style={styles.botonAccion}
+                  />
+                  <CustomButton
+                    title="Editar"
+                    variant="action-view"
+                    style={styles.botonAccion}
+                  />
+                </View>
               </View>
             </View>
           </Tarjetas>
@@ -158,8 +172,6 @@ export default function MisServiciosScreen() {
           </View>
         </View>
       </Modal>
-
-      <UserBottomTabBar activeTab="Inicio" />
     </SafeAreaView>
   );
 }
@@ -355,5 +367,16 @@ const styles = StyleSheet.create({
     color: '#FFFFFF',
     fontWeight: '700',
     fontSize: 14,
+  },
+    botonAccion: {
+    marginLeft: 8,
+  },
+    filaAcciones: {
+    flexDirection: 'row',
+    justifyContent: 'flex-end',
+    gap: 10,
+    borderTopWidth: 1,
+    borderTopColor: '#F8FAFC',
+    paddingTop: 8,
   },
 });

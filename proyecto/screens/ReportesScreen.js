@@ -12,7 +12,6 @@ import AppHeader from '../components/AppHeader';
 import Tarjetas from '../components/Tarjetas';
 import CustomInput from '../components/CustomInput';
 import CustomButton from '../components/CustomButton';
-import AdminBottomTabBar from '../components/AdminBottomTabBar';
 
 export default function ReportesScreen() {
   return (
@@ -92,9 +91,6 @@ export default function ReportesScreen() {
           style={styles.botonDescargar}
         />
       </ScrollView>
-
-      {/* Barra de Navegación Administrador */}
-      <AdminBottomTabBar activeTab="Reportes" />
     </SafeAreaView>
   );
 }

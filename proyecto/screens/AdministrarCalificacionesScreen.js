@@ -12,7 +12,6 @@ import AppHeader from '../components/AppHeader';
 import Avatar from '../components/Avatar';
 import Tarjetas from '../components/Tarjetas';
 import CustomButton from '../components/CustomButton';
-import AdminBottomTabBar from '../components/AdminBottomTabBar';
 
 export default function AdministrarCalificacionesScreen() {
   const listaCalificaciones = [
@@ -98,9 +97,6 @@ export default function AdministrarCalificacionesScreen() {
           </Tarjetas>
         ))}
       </ScrollView>
-
-      {/* Barra de Navegación Administrador */}
-      <AdminBottomTabBar activeTab="Panel" />
     </SafeAreaView>
   );
 }

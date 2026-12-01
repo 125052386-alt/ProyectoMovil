@@ -10,7 +10,6 @@ import {
 } from 'react-native';
 import Avatar from '../components/Avatar';
 import CustomButton from '../components/CustomButton';
-import UserBottomTabBar from '../components/UserBottomTabBar';
 
 export default function PerfileUScreen() {
   const opcionesMenu = [
@@ -66,9 +65,6 @@ export default function PerfileUScreen() {
           />
         </View>
       </ScrollView>
-
-      {/* Barra de Navegación Inferior */}
-      <UserBottomTabBar activeTab="Inicio" />
     </SafeAreaView>
   );
 }

@@ -8,7 +8,6 @@ import {
   StyleSheet,
   StatusBar,
 } from 'react-native';
-import UserBottomTabBar from '../components/UserBottomTabBar';
 
 const PESTANAS_FILTRO = [
   { id: 'pendientes', etiqueta: 'Pendientes (3)', activo: true },
@@ -148,8 +147,6 @@ export default function SolicitudesRecibidasScreen() {
           </View>
         ))}
       </ScrollView>
-
-      <UserBottomTabBar activeTab="Inicio" />
     </SafeAreaView>
   );
 }

@@ -10,7 +10,6 @@ import {
 import AppHeader from '../components/AppHeader';
 import Tarjetas from '../components/Tarjetas';
 import CustomButton from '../components/CustomButton';
-import UserBottomTabBar from '../components/UserBottomTabBar';
 
 export default function FavoritosScreen() {
   const listaFavoritos = [
@@ -73,9 +72,6 @@ export default function FavoritosScreen() {
           </Tarjetas>
         ))}
       </ScrollView>
-
-      {/* Barra de Navegación Inferior */}
-      <UserBottomTabBar activeTab="Inicio" />
     </SafeAreaView>
   );
 }

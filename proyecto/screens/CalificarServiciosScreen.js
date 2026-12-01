@@ -12,7 +12,6 @@ import Avatar from '../components/Avatar';
 import Tarjetas from '../components/Tarjetas';
 import CustomInput from '../components/CustomInput';
 import CustomButton from '../components/CustomButton';
-import UserBottomTabBar from '../components/UserBottomTabBar';
 
 export default function CalificarServicioScreen() {
   return (
@@ -96,9 +95,6 @@ export default function CalificarServicioScreen() {
           style={styles.botonConfirmar}
         />
       </ScrollView>
-
-      {/* Barra de Navegación Inferior */}
-      <UserBottomTabBar activeTab="Inicio" />
     </SafeAreaView>
   );
 }

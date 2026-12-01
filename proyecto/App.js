@@ -10,6 +10,7 @@ import CategoriasScreen from './screens/CategoriasScreen';
 import FavoritosScreen from './screens/FavoritosScreen';
 import HistorialScreen from './screens/HistorialScreen';
 import LoginScreen from './screens/loginScreen';
+import IntercambiosScreen from './screens/IntercambiosScreen';
 import MisHabilidadesScreen from './screens/MHabilidadesScreen';
 import MisServiciosScreen from './screens/MisServiciosScreen';
 import PerfileUScreen from './screens/PerfilUScreen';
@@ -17,6 +18,7 @@ import RegistroScreen from './screens/registroScreen';
 import ReportesScreen from './screens/ReportesScreen';
 import SolicitarServiciosScreen from './screens/SolicitarServiciosScreen';
 import SolicitudesRecibidasScreen from './screens/SolicitudesRecibidasScreen';
+import AdministrarUseryAdminScreen from './screens/AdministrarUseryAdminScreen';
 
 export default function App() {
   const [screen, setScreen] = useState('menu');
@@ -42,6 +44,8 @@ export default function App() {
       return <SafeAreaProvider><AdminDashboardScreen /></SafeAreaProvider>;
     case 'categorias':
       return <SafeAreaProvider><CategoriasScreen /></SafeAreaProvider>;
+    case 'intercambios':
+      return <SafeAreaProvider><IntercambiosScreen /></SafeAreaProvider>;
     case 'administrarServicios':
       return <SafeAreaProvider><AdministrarServiciosScreen /></SafeAreaProvider>;
     case 'administrarUsuarios':
@@ -54,6 +58,8 @@ export default function App() {
       return <SafeAreaProvider><ReportesScreen /></SafeAreaProvider>;
     case 'solicitudesRecibidas':
       return <SafeAreaProvider><SolicitudesRecibidasScreen /></SafeAreaProvider>;
+    case 'administraruseryadmin':
+      return <SafeAreaProvider><AdministrarUseryAdminScreen/></SafeAreaProvider>; 
     case 'menu':
     default:
       return (
@@ -63,19 +69,8 @@ export default function App() {
             <Button title="Login" onPress={() => setScreen('login')} />
             <Button title="Registro" onPress={() => setScreen('registro')} />
             <Button title="Perfil de usuario" onPress={() => setScreen('perfil')} />
-            <Button title="Mis habilidades" onPress={() => setScreen('habilidades')} />
-            <Button title="Mis servicios" onPress={() => setScreen('misServicios')} />
-            <Button title="Solicitar servicios" onPress={() => setScreen('solicitarServicios')} />
-            <Button title="Favoritos" onPress={() => setScreen('favoritos')} />
-            <Button title="Historial" onPress={() => setScreen('historial')} />
             <Button title="Panel de administrador" onPress={() => setScreen('panelAdmin')} />
-            <Button title="Categorías" onPress={() => setScreen('categorias')} />
-            <Button title="Administrar servicios" onPress={() => setScreen('administrarServicios')} />
-            <Button title="Administrar usuarios" onPress={() => setScreen('administrarUsuarios')} />
-            <Button title="Administrar calificaciones" onPress={() => setScreen('administrarCalificaciones')} />
-            <Button title="Calificar servicios" onPress={() => setScreen('calificarServicios')} />
-            <Button title="Reportes" onPress={() => setScreen('reportes')} />
-            <Button title="Solicitudes recibidas" onPress={() => setScreen('solicitudesRecibidas')} />
+
           </View>
         </SafeAreaProvider>
       );

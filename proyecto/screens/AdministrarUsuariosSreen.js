@@ -13,22 +13,17 @@ import SearchBar from '../components/SearchBar';
 import Avatar from '../components/Avatar';
 import Tarjetas from '../components/Tarjetas';
 import CustomButton from '../components/CustomButton';
-import AdminBottomTabBar from '../components/AdminBottomTabBar';
 
 export default function AdministrarUsuariosScreen() {
-  const pestanasFiltro = [
-    { label: 'Todos', active: true },
-    { label: 'Administrador', active: false },
-    { label: 'Usuario', active: false },
-  ];
+
 
   const listaUsuarios = [
     {
       id: '1',
       name: 'Juan Pérez',
       email: 'Correo: juan.perez@ejemplo.com',
-      role: 'Administrador',
-      roleType: 'admin',
+      role: 'Usuario',
+      roleType: 'user',
       initials: 'JP',
       avatarBg: '#0FAD76',
       services: '12',
@@ -63,28 +58,7 @@ export default function AdministrarUsuariosScreen() {
         {/* Barra de Búsqueda */}
         <SearchBar placeholder="Buscar Usuario..." />
 
-        {/* Pestañas de Filtro */}
-        <View style={styles.filaPestanasFiltro}>
-          {pestanasFiltro.map((tab, index) => (
-            <TouchableOpacity
-              key={index}
-              style={[
-                styles.pastillaPestana,
-                tab.active ? styles.pastillaPestanaActiva : styles.pastillaPestanaInactiva,
-              ]}
-              activeOpacity={0.7}
-            >
-              <Text
-                style={[
-                  styles.textoPestana,
-                  tab.active ? styles.textoPestanaActivo : styles.textoPestanaInactivo,
-                ]}
-              >
-                {tab.label}
-              </Text>
-            </TouchableOpacity>
-          ))}
-        </View>
+
 
         {/* Lista de Tarjetas de Usuarios */}
         {listaUsuarios.map((user) => (
@@ -154,9 +128,6 @@ export default function AdministrarUsuariosScreen() {
           </Tarjetas>
         ))}
       </ScrollView>
-
-      {/* Barra de Navegación Administrador */}
-      <AdminBottomTabBar activeTab="Usuarios" />
     </SafeAreaView>
   );
 }

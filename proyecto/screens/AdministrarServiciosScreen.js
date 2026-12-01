@@ -12,7 +12,6 @@ import AppHeader from '../components/AppHeader';
 import SearchBar from '../components/SearchBar';
 import Tarjetas from '../components/Tarjetas';
 import CustomButton from '../components/CustomButton';
-import AdminBottomTabBar from '../components/AdminBottomTabBar';
 
 export default function AdministrarServiciosScreen() {
   const listaServicios = [
@@ -81,9 +80,6 @@ export default function AdministrarServiciosScreen() {
           </Tarjetas>
         ))}
       </ScrollView>
-
-      {/* Barra de Navegación Administrador */}
-      <AdminBottomTabBar activeTab="Servicios" />
     </SafeAreaView>
   );
 }

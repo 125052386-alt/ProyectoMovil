@@ -13,7 +13,6 @@ import {
 import AppHeader from '../components/AppHeader';
 import CustomButton from '../components/CustomButton';
 import Tarjetas from '../components/Tarjetas';
-import UserBottomTabBar from '../components/UserBottomTabBar';
 
 export default function MisHabilidadesScreen() {
   const [modalVisible, setModalVisible] = useState(false);
@@ -77,6 +76,11 @@ export default function MisHabilidadesScreen() {
                 style={styles.botonAccion}
               />
               <CustomButton
+                title="Editar"
+                variant="action-view"
+                style={styles.botonAccion}
+              />
+              <CustomButton
                 title="Eliminar"
                 variant="action-delete"
                 style={styles.botonAccion}
@@ -136,8 +140,6 @@ export default function MisHabilidadesScreen() {
           </View>
         </View>
       </Modal>
-
-      <UserBottomTabBar activeTab="Inicio" />
     </SafeAreaView>
   );
 }

@@ -10,7 +10,6 @@ import {
 import AppHeader from '../components/AppHeader';
 import Tarjetas from '../components/Tarjetas';
 import Avatar from '../components/Avatar';
-import AdminBottomTabBar from '../components/AdminBottomTabBar';
 
 export default function AdminDashboardScreen() {
   const datosGrafica = [
@@ -107,9 +106,6 @@ export default function AdminDashboardScreen() {
           </View>
         </Tarjetas>
       </ScrollView>
-
-      {/* Barra de Navegación Administrador */}
-      <AdminBottomTabBar activeTab="Panel" />
     </SafeAreaView>
   );
 }

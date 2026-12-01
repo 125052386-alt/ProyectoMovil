@@ -11,7 +11,6 @@ import AppHeader from '../components/AppHeader';
 import SearchBar from '../components/SearchBar';
 import Tarjetas from '../components/Tarjetas';
 import CustomButton from '../components/CustomButton';
-import AdminBottomTabBar from '../components/AdminBottomTabBar';
 
 export default function CategoriasScreen() {
   const listaCategorias = [
@@ -84,9 +83,6 @@ export default function CategoriasScreen() {
           </Tarjetas>
         ))}
       </ScrollView>
-
-      {/* Barra de Navegación Administrador */}
-      <AdminBottomTabBar activeTab="Panel" />
     </SafeAreaView>
   );
 }
